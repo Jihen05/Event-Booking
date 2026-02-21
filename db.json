@@ -1,0 +1,261 @@
+{
+  "events": [
+    {
+      "id": 1,
+      "name": "Summer Music Festival 2026",
+      "date": "2026-06-15T14:00:00Z",
+      "venue": "Golden Gate Park",
+      "city": "San Francisco",
+      "country": "USA",
+      "price": {
+        "min": 120,
+        "max": 350
+      },
+      "image": "https://images.unsplash.com/photo-1582711012124-a56cf82307a0?q=80&w=1240&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "category": "Festival",
+      "description": "Three days of non-stop music featuring 50+ artists across multiple stages",
+      "availableSeats": 15000
+    },
+    {
+      "id": 2,
+      "name": "Rock Legends Live",
+      "date": "2026-03-28T20:00:00Z",
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "country": "USA",
+      "price": {
+        "min": 85,
+        "max": 400
+      },
+      "image": "https://images.unsplash.com/photo-1629276301687-be2af9fd6ba8?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "category": "Concert",
+      "description": "Epic rock concert featuring legendary bands from the 80s and 90s",
+      "availableSeats": 20000
+    },
+    {
+      "id": 3,
+      "name": "EDM Night: Neon Dreams",
+      "date": "2026-04-10T22:00:00Z",
+      "venue": "Echo Arena",
+      "city": "Las Vegas",
+      "country": "USA",
+      "price": {
+        "min": 60,
+        "max": 180
+      },
+      "image": "https://images.unsplash.com/photo-1713450605044-3ca1eed07534?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "category": "Concert",
+      "description": "All-night electronic dance music party with world-famous DJs",
+      "availableSeats": 8000
+    },
+    {
+      "id": 4,
+      "name": "Jazz & Blues Under the Stars",
+      "date": "2026-05-05T19:30:00Z",
+      "venue": "Hollywood Bowl",
+      "city": "Los Angeles",
+      "country": "USA",
+      "price": {
+        "min": 45,
+        "max": 150
+      },
+      "image": "https://images.unsplash.com/photo-1541804627596-3b5b9ef58c93?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "category": "Concert",
+      "description": "Outdoor evening of smooth jazz and classic blues performances",
+      "availableSeats": 5000
+    },
+    {
+      "id": 5,
+      "name": "Food Truck Festival",
+      "date": "2026-04-20T11:00:00Z",
+      "venue": "Waterfront Park",
+      "city": "Miami",
+      "country": "USA",
+      "price": {
+        "min": 25,
+        "max": 60
+      },
+      "image": "https://images.unsplash.com/photo-1683508700255-f9b09a11f687?q=80&w=715&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "category": "Festival",
+      "description": "Over 100 gourmet food trucks, live music, and family entertainment",
+      "availableSeats": 10000
+    },
+    {
+      "id": 6,
+      "name": "NBA Finals Game 5",
+      "date": "2026-06-18T20:00:00Z",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "country": "USA",
+      "price": {
+        "min": 200,
+        "max": 1500
+      },
+      "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400",
+      "category": "Sports",
+      "description": "Championship basketball game - witness history in the making",
+      "availableSeats": 18000
+    },
+    {
+      "id": 7,
+      "name": "Comedy Night: Stand-Up Legends",
+      "date": "2026-03-22T21:00:00Z",
+      "venue": "Comedy Cellar",
+      "city": "New York",
+      "country": "USA",
+      "price": {
+        "min": 35,
+        "max": 85
+      },
+      "image": "https://images.unsplash.com/photo-1585699324551-f6c309eedeca?w=400",
+      "category": "Comedy",
+      "description": "Hilarious night featuring top comedians and surprise guests",
+      "availableSeats": 400
+    },
+    {
+      "id": 8,
+      "name": "Hip-Hop Festival",
+      "date": "2026-07-12T16:00:00Z",
+      "venue": "Randall's Island Park",
+      "city": "New York",
+      "country": "USA",
+      "price": {
+        "min": 95,
+        "max": 250
+      },
+      "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400",
+      "category": "Festival",
+      "description": "Two-day hip-hop celebration with today's hottest artists",
+      "availableSeats": 25000
+    },
+    {
+      "id": 9,
+      "name": "Wine & Jazz Evening",
+      "date": "2026-05-15T18:00:00Z",
+      "venue": "Napa Valley Vineyard",
+      "city": "Napa",
+      "country": "USA",
+      "price": {
+        "min": 75,
+        "max": 200
+      },
+      "image": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400",
+      "category": "Festival",
+      "description": "Elegant evening of wine tasting paired with live jazz music",
+      "availableSeats": 500
+    },
+    {
+      "id": 10,
+      "name": "Indie Rock Showcase",
+      "date": "2026-04-08T20:00:00Z",
+      "venue": "The Roxy Theatre",
+      "city": "Los Angeles",
+      "country": "USA",
+      "price": {
+        "min": 30,
+        "max": 65
+      },
+      "image": "https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?w=400",
+      "category": "Concert",
+      "description": "Discover the next big indie bands in an intimate venue",
+      "availableSeats": 800
+    },
+    {
+      "id": 11,
+      "name": "Latin Music Fiesta",
+      "date": "2026-06-05T19:00:00Z",
+      "venue": "American Airlines Arena",
+      "city": "Miami",
+      "country": "USA",
+      "price": {
+        "min": 70,
+        "max": 220
+      },
+      "image": "https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=400",
+      "category": "Concert",
+      "description": "Night of reggaeton, salsa, and Latin pop hits",
+      "availableSeats": 12000
+    },
+    {
+      "id": 12,
+      "name": "Beer & BBQ Festival",
+      "date": "2026-05-25T12:00:00Z",
+      "venue": "Millennium Park",
+      "city": "Chicago",
+      "country": "USA",
+      "price": {
+        "min": 40,
+        "max": 90
+      },
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400",
+      "category": "Festival",
+      "description": "Craft beers, BBQ competitions, and live country music",
+      "availableSeats": 8000
+    },
+    {
+      "id": 13,
+      "name": "Pop Star Arena Tour",
+      "date": "2026-07-20T19:30:00Z",
+      "venue": "T-Mobile Arena",
+      "city": "Las Vegas",
+      "country": "USA",
+      "price": {
+        "min": 110,
+        "max": 500
+      },
+      "image": "https://images.unsplash.com/photo-1540039155733-5bb30b53aa14?w=400",
+      "category": "Concert",
+      "description": "Chart-topping pop sensation on their world tour",
+      "availableSeats": 18000
+    },
+    {
+      "id": 14,
+      "name": "Country Music Fest",
+      "date": "2026-08-02T15:00:00Z",
+      "venue": "Nissan Stadium",
+      "city": "Nashville",
+      "country": "USA",
+      "price": {
+        "min": 80,
+        "max": 300
+      },
+      "image": "https://images.unsplash.com/photo-1508979822114-db019a20d576?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "category": "Festival",
+      "description": "Weekend of country's biggest stars and rising talents",
+      "availableSeats": 50000
+    },
+    {
+      "id": 15,
+      "name": "Street Art Festival",
+      "date": "2026-06-28T10:00:00Z",
+      "venue": "Downtown Arts District",
+      "city": "Los Angeles",
+      "country": "USA",
+      "price": {
+        "min": 0,
+        "max": 30
+      },
+      "image": "https://images.unsplash.com/photo-1678646142794-253fdd20fa05?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "category": "Festival",
+      "description": "Free street art, live graffiti, music, and food trucks",
+      "availableSeats": 20000
+    },
+    {
+      "id": 16,
+      "name": "Boxing Championship Night",
+      "date": "2026-05-30T21:00:00Z",
+      "venue": "MGM Grand Garden Arena",
+      "city": "Las Vegas",
+      "country": "USA",
+      "price": {
+        "min": 150,
+        "max": 2000
+      },
+      "image": "https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?w=400",
+      "category": "Sports",
+      "description": "World title fight - heavyweight championship bout",
+      "availableSeats": 16000
+    }
+  ],
+  "bookings": []
+}
